@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/tracker/static/css/main.f8e8450c.css",
+    "main.js": "/tracker/static/js/main.abb036a8.js",
+    "index.html": "/tracker/index.html",
+    "main.f8e8450c.css.map": "/tracker/static/css/main.f8e8450c.css.map",
+    "main.abb036a8.js.map": "/tracker/static/js/main.abb036a8.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.f8e8450c.css",
+    "static/js/main.abb036a8.js"
+  ]
+}
